@@ -1,2 +1,2 @@
 # exercise1
-Space Shooter
+Space Shooter game
