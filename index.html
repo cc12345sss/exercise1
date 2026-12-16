@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Space Shooter | Enhanced</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game-shell">
+    <header><h1>SPACE SHOOTER</h1><p>Defend the stars!</p></header>
+    <div class="toolbar">
+      <span id="status" aria-live="polite">Ready to launch</span>
+      <div class="stats"><span id="health" aria-label="Health: 3 of 3">Health: <span class="hearts" aria-hidden="true">♥ ♥ ♥</span></span><span id="score">Score: 0</span></div>
+    </div>
+    <div class="canvas-wrap">
+      <canvas id="game" width="960" height="540" aria-label="Space shooter game field"></canvas>
+      <div id="overlay" class="overlay">
+        <h2 id="overlay-title">Ready, Pilot?</h2>
+        <p id="overlay-text">Move with ← → or A / D. Hold Space to shoot. You have 3 health points.</p>
+        <button id="start" type="button">Start Game</button>
+      </div>
+    </div>
+    <div class="actions">
+      <button id="pause" class="secondary" type="button" disabled>Pause</button>
+      <button id="restart" class="secondary" type="button">Restart</button>
+      <button id="mute" class="secondary" type="button" aria-pressed="false">Sound: On</button>
+    </div>
+    <footer>← / A: Left &nbsp; • &nbsp; → / D: Right &nbsp; • &nbsp; Space: Fire &nbsp; • &nbsp; P: Pause / Resume</footer>
+  </main>
+</body>
+</html>

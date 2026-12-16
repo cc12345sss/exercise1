@@ -1,0 +1,25 @@
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#060b1b;color:#e8f4ff;font-family:system-ui,-apple-system,Segoe UI,sans-serif}
+body{display:flex;justify-content:center;align-items:center;padding:18px}
+.game-shell{width:min(100%,1020px)}
+header{text-align:center;margin-bottom:12px}
+h1{margin:0;color:#76e6ff;letter-spacing:.17em;font-size:clamp(1.5rem,3vw,2.4rem);text-shadow:0 0 22px #19a6d766}
+header p{margin:4px 0;color:#a7b8d5}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 4px;font-weight:700;color:#cde8fa}
+.stats{display:flex;gap:22px;align-items:center}
+.hearts{color:#ff6c90;letter-spacing:2px}
+.canvas-wrap{position:relative;overflow:hidden;border:2px solid #345476;border-radius:14px;box-shadow:0 12px 50px #0009,0 0 28px #128ac322;background:#050b1d}
+canvas{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.overlay{position:absolute;inset:0;background:#030a1bd9;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px}
+.overlay.hidden{display:none}
+.overlay h2{font-size:clamp(1.5rem,4vw,2.7rem);margin:0 0 12px;color:#fff}
+.overlay p{color:#b9cfe9;margin:0 0 24px;line-height:1.6}
+button{background:#36c5ec;color:#061426;border:0;border-radius:10px;padding:13px 34px;font:700 1.1rem system-ui;cursor:pointer;box-shadow:0 5px 0 #127b9a}
+button:hover:not(:disabled){background:#7de6ff}
+button:focus-visible{outline:3px solid #fff;outline-offset:4px}
+button:disabled{opacity:.45;cursor:not-allowed}
+.actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:14px}
+button.secondary{background:#19334f;color:#d4ecff;border:1px solid #3e6687;box-shadow:none;font-size:.92rem;padding:9px 18px}
+button.secondary:hover:not(:disabled){background:#285577}
+footer{text-align:center;color:#aabed9;padding:14px 4px;font-size:.95rem}
+@media(max-width:600px){body{padding:8px;align-items:flex-start}.toolbar{font-size:.78rem;flex-wrap:wrap}.stats{gap:12px}footer{line-height:1.9;font-size:.8rem}.overlay p{font-size:.8rem}.overlay h2{font-size:1.4rem}button{padding:9px 20px}.actions{gap:7px}button.secondary{padding:8px 12px;font-size:.8rem}}
